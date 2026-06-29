@@ -1,3 +1,20 @@
+# Sales Analysis Dashboard using SQL and Power BI
+
+## Project Overview
+
+This project focuses on analyzing retail sales data to uncover business insights related to revenue trends, product performance, customer behavior, and regional sales distribution. SQL was used for data analysis, while Power BI was utilized to build an interactive dashboard for visualizing key business metrics and supporting data-driven decision-making.
+
+---
+
+## Business Problem
+
+Organizations generate large amounts of sales data but often struggle to convert it into actionable insights. This project aims to analyze historical sales transactions and develop an interactive dashboard that enables stakeholders to monitor business performance, identify trends, and make informed decisions.
+
+---
+
+## Project Structure
+
+```text
 Sales-Analysis-Dashboard
 │
 ├── dataset
@@ -13,62 +30,101 @@ Sales-Analysis-Dashboard
 │   └── dashboard.png
 │
 └── README.md
+```
 
-**Sales Analysis Dashboard**
+---
 
-**Project Overview**
-This project analyzes retail sales data to identify key business insights such as revenue trends,
-product performance, and regional sales distribution. The analysis was performed using SQL, 
-and an interactive dashboard was created in Power BI to visualize key performance indicators.**
+## Tools and Technologies
 
+* SQL — Data extraction and analysis
+* Power BI — Interactive dashboard development
+* Microsoft Excel / CSV — Dataset storage and preprocessing
 
+---
 
-**Business Problem**
-Companies generate large volumes of sales data but often struggle to extract meaningful insights.
-This project aims to analyze sales transactions and build a dashboard that helps stakeholders understand 
-business performance and make data-driven decisions.
+## Dataset Information
 
+The dataset contains retail sales transaction records with the following attributes:
 
-**Tools Used**
-SQL (Data Analysis)
-Power BI (Dashboard Visualization)
-Excel / CSV Dataset
+* Order ID
+* Order Date
+* Customer Name
+* Region
+* Product Category
+* Sales
+* Profit
+* Quantity
 
+---
 
-**Dataset**
-The dataset contains retail sales transactions including:
-Order ID
-Order Date
-Customer Name
-Region
-Product Category
-Sales
-Profit
-Quantity
+## Key Analysis Performed
 
+* Total revenue and profit analysis
+* Regional sales performance analysis
+* Product category performance evaluation
+* Identification of top-selling products
+* Monthly sales trend analysis
+* Profitability analysis across products and regions
 
+---
 
+## Dashboard Features
 
-**Key Analysis Performed**
-Total revenue and profit analysis
-Regional sales performance
-Product category analysis
-Top-selling products
-Monthly sales trends
-
-
-
-**Dashboard Features**
 The Power BI dashboard includes:
-Total Sales KPI
-Total Profit KPI
-Sales by Region
 
-**Monthly Sales Trend**
-Category Performance
-Top 10 Products
-Key Insights
-West region generated the highest revenue.
-Technology category produced the highest profit.
-Some products generated high sales but negative profit.
-Sales increased significantly during the holiday season.
+* Total Sales KPI
+* Total Profit KPI
+* Sales by Region
+* Monthly Sales Trend
+* Category Performance Analysis
+* Top 10 Products by Sales
+* Interactive filters and slicers for dynamic analysis
+
+---
+
+## Key Insights
+
+* The **West** region generated the highest revenue.
+* The **Technology** category produced the highest profit.
+* Several products generated high sales but resulted in negative profit margins.
+* Sales experienced a significant increase during the holiday season.
+
+---
+
+## Dashboard Preview
+
+Add your dashboard screenshot below:
+
+```markdown
+![Sales Dashboard](screenshots/dashboard.png)
+```
+
+---
+
+## Skills Demonstrated
+
+* SQL Query Writing
+* Data Cleaning and Transformation
+* Exploratory Data Analysis (EDA)
+* Business Intelligence
+* Dashboard Development
+* Data Visualization
+* KPI Reporting
+* Business Insights Generation
+
+---
+
+## Future Enhancements
+
+* Sales forecasting using Machine Learning models.
+* Customer segmentation analysis.
+* Automated dashboard refresh using live database connections.
+* Advanced profitability and customer lifetime value analysis.
+
+---
+
+## Author
+
+**Kashish Malviya**
+
+MCA Student | Data Analytics Enthusiast | Machine Learning Practitioner
